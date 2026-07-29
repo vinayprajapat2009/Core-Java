@@ -16,22 +16,20 @@ public class TestIterator {
 		list.add("watermalon");
 		list.add("Chiku");
 	     
-		System.out.println("list: " + list);
-		System.out.println("-------");
-		
-		Iterator it = list.iterator();
-
-		while(it.hasNext()) {
-			Object o = it.next();
-			System.out.println(o);
-			if(o.equals("Apple")) {
-			it.remove();
-			}
-		}
-		
-		System.out.println("--------");
-		System.out.println(list);
-	
-	
+	      System.out.println("list: " + list);
+	      System.out.println("-----------");
+	      
+	      Iterator it = list.iterator();
+	      
+	      while(it.hasNext()) {
+	    	  Object o = it.next();
+	    	  System.out.println(o);
+	    	 if(o.equals("Chiku")){
+	    		 it.remove();
+	    	 }
+	      }
+	      System.out.println("-----------");
+	      System.out.println("list: " + list);
+	      
 	}
 	}

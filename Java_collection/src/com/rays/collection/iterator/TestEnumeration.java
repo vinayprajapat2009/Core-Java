@@ -15,26 +15,19 @@ public class TestEnumeration {
 		v.add("orange");
 		v.add("chiku");
 		v.add("watemalon");
+	
+		System.out.println("list: " + v);
+		System.out.println("--------");
 		
-		System.out.println("v: " + v);
-		System.out.println("---------");
-		
-		Enumeration	e = v.elements();
-		 
-		v.add("mango");//No excaption here ----> fail safe
-		
+		Enumeration e = v.elements();
 		
 		while(e.hasMoreElements()) {
-		Object o = e.nextElement();
-		System.out.println(o);
+			Object o = e.nextElement();
+			System.out.println(o);
 		}
-		
 		System.out.println("---------");
 		
-		System.out.println("v: " + v);
-		
-		
-		
+		System.out.println("V: " + v);
 	}
 
 }
